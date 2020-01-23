@@ -1,6 +1,6 @@
 # Java笔记
 
-## 一、Java cmd执行
+## 一、Java的Terminal执行
 
 1. 创建 `.java`文件
    1. 命令：vim filename.java
@@ -10,6 +10,11 @@
    1. 命令： java filename.java
    2. 结果：生成`.class` 文件
 
-3. 执行过程
-   ![Java1_1](http://../Java1_1.png)
+3. 执行过程  
+   1. java filename
+   2. 注意：`没有后缀`
+
+    ![Java1_1](https://gitee.com/KawYang/Notes/raw/master/Image/Java1_1.png)
+
+## 二、数据类型
 
