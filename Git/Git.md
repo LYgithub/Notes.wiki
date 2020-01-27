@@ -67,7 +67,7 @@ Github是Git的代码托管中心（远程库）
 
 >* 团队内协作
 
-![](https://gitee.com/KawYang/Notes/blob/master/Image/Git团队合作.png)
+![Git_Git团队合作](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Git_Git团队合作.png)
 
 >* 跨团队协作
 ![此处输入图片的描述](http://m.qpic.cn/psc?/V14Pg4Bj4aiM1I/hsnfJ.a5yg7.BhItQyNwPeCnLEaSDHt.J038u0BOLPNbvCjE5xkT5gp8dpT34K6534K.HtID0bKjVVMk1yrEjNVh0WQLIAkUmnphl1s8Qn4!/b&bo=gwVnAwAAAAADN*A!&rf=viewer_4)

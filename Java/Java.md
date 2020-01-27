@@ -14,7 +14,18 @@
    1. java filename
    2. 注意：`没有后缀`
 
-    ![Java1_1](https://gitee.com/KawYang/Notes/raw/master/Image/Java1_1.png)
+    ![Java1_1](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Java1_1.png)
 
 ## 二、数据类型
 
+```java
+public class Main{
+    public static void main(String []args){
+        int x,y,sum;
+        x = 3;
+        y = 5;
+        sum = x + y;
+        System.out.println(sum);
+    }
+}
+```
