@@ -29,3 +29,12 @@ public class Main{
     }
 }
 ```
+
+### 数据输入
+
+```java
+    Scanner reader = new Scanner(System.in);
+    //reader.next()  读取一个单词 ，charAt 是第几个字符，字从0 开始编号
+    char x = reader.next().charAt(0);
+    int a = reader.nextInt();
+```
