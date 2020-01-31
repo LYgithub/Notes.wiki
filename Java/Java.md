@@ -97,7 +97,7 @@ public class Main{
     }
 ```
 
-## 四、函数
+## 四、Math类
 
 ### Math类与数学函数
 
@@ -105,7 +105,7 @@ public class Main{
 ![Math_2](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Math_2.png)
 ![Math_3](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Math_3.png)
 
-### 字符串
+## 五、字符串
 
 String 不可变  
 声明：直接赋值或者new一个
