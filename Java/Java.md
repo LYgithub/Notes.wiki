@@ -183,3 +183,21 @@ s1.equals(s4):true
 
 ![String_2](https://gitee.com/KawYang/Notes/raw/master/Image/Java/String_2.png)
 
+### StringBuffer
+
+字符串可以修改
+
+```java
+    public static void main(String[] args) {
+        StringBuffer s1 = new StringBuffer();
+        s1.append("Hello");
+        s1.append("World!");
+        //HelloWorld!
+        s1.insert(5," ");
+        //Hello World!
+        s1.replace(11,12,"?");
+        //Hello World?
+        s1.delete(0,6);
+        // World?
+    }
+```
