@@ -201,3 +201,33 @@ s1.equals(s4):true
         // World?
     }
 ```
+
+### Random 类
+
+- Random random = new Random(int a);  
+//a 是种子
+- random.nextInt(int b)  
+//b 是生成的范围（从0开始到b）$\color{red}{「左闭右开」}$
+
+```java
+    public static void main(String[] args) {
+        try{
+
+            Random random1 = new Random(1);
+            Random random2 = new Random(1);
+            for (int i = 0; i < 10; i++) {
+                System.out.print(random1.nextInt(10)+"\t");
+            }
+            System.out.println();
+            Thread.sleep(1000);
+            for (int i = 0; i < 10; i++) {
+                System.out.print(random2.nextInt(10)+"\t");
+            }
+            System.out.println();
+
+        }catch (Exception e){
+            System.out.println(e);
+            e.printStackTrace();
+        }
+    }
+```
