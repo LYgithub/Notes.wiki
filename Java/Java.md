@@ -75,7 +75,7 @@ public class Main{
     }
 ```
 
-- 以上代码通过 $\color{red}{outer:}$ 指定了continue的跳转位置，所以在此处相当于__$\color{red}{break}$__
+- 以上代码通过 $\color{red}{outer:}$ 指定了continue的跳转位置，所以在此处相当于$\color{red}{break}$
   - 通过该方法可以跳出多重循环。 $\color{red}{但区别于 GOTO语句}$
 
 ```java
