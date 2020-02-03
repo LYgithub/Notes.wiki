@@ -213,7 +213,7 @@ s1.equals(s4):true
     public static void main(String[] args) {
         try{
 
-            Random random1 = new Random(1);
+            Random random1 = new Random         (1);
             Random random2 = new Random(1);
             for (int i = 0; i < 10; i++) {
                 System.out.print(random1.nextInt(10)+"\t");
@@ -229,5 +229,66 @@ s1.equals(s4):true
             System.out.println(e);
             e.printStackTrace();
         }
+    }
+```
+
+## 六、时间和日历
+
+### Date类
+
+yy :年  MM :月  dd :日  
+E : 星期  G：公元  
+HH:时  mm:分  ss:秒
+
+```java
+    public static void DateTest(){
+
+        Date date = new Date();
+        System.out.println(date);
+        String patten = "yy-MM-dd";
+        SimpleDateFormat sdf = new SimpleDateFormat(patten);
+        String timePattern = sdf.format(date);
+        System.out.println(timePattern);
+        patten = "yyyy年MM月dd日,E HH时mm分ss秒";
+        sdf = new SimpleDateFormat(patten);
+        timePattern = sdf.format(date);
+        System.out.println(timePattern);
+    }
+```
+
+### Calendar类
+
+$\color{red}{(calendar.get(Calendar.DAY\_OF\_WEEK)+6)\%7 }$
+
+```java
+
+    public static void CalendarTest(){
+
+        Calendar calendar = Calendar.getInstance();
+        /**
+         *  日期
+         */
+        //或者calender.get(1);
+        int year = calendar.get(Calendar.YEAR);
+        //从0开始
+        int month = calendar.get(Calendar.MONTH)+1;
+        int day = calendar.get(Calendar.DATE);
+        System.out.println(year+"年"+month+"月"+day+"日");
+        /**
+         *  时间
+         */
+        //Calendar.HOUR 是12 进制 HOUR_OF_DAY 24小时制
+        int hour = calendar.get(Calendar.HOUR_OF_DAY);
+        int minute = calendar.get(Calendar.MINUTE);
+        int second = calendar.get(Calendar.SECOND);
+        System.out.println(hour+":"+minute+":"+second);
+        //日期设置
+        calendar.set(2007,11,21);
+        System.out.println(calendar.get(Calendar.MONTH));
+
+        //星期 一 -> 2
+        //星期 六 -> 7
+        //星期 日 -> 1
+        System.out.println((calendar.get(Calendar.DAY_OF_WEEK)+6)%7);
     }
 ```
