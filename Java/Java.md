@@ -45,7 +45,7 @@ public class Main{
 
 ### 跳转语句
 
-- continue:$\color{red}{不使用“返回值”时}$表示跳出该次循环，即之后的代码不在执行。  
+- continue: $\color{red}{不使用“返回值”时}$ 表示跳出该次循环，即之后的代码不在执行。  
 但是，该语句可以通过 指定跳转位置，改变跳转的方向
 
 ```java
@@ -75,7 +75,7 @@ public class Main{
     }
 ```
 
-- 以上代码通过 $\color{red}{outer:}$ 指定了continue的跳转位置，所以在此处相当于$\color{red}{break}$
+- 以上代码通过 $\color{red}{outer:}$ 指定了continue的跳转位置，所以在此处相当于__$\color{red}{break}$__
   - 通过该方法可以跳出多重循环。 $\color{red}{但区别于 GOTO语句}$
 
 ```java
