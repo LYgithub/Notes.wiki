@@ -157,8 +157,8 @@ public class String_1 {
     }
 ```
 
-1-999 之间两两相互取余 结果不想等的概率 99.9%
-只有当i和j想等时，相互取余想等都为0
+1-999 之间两两相互取余 结果不相等的概率 99.9%
+只有当 i 和 j 相等时，相互取余相等都为0
 
 ```java
 public static void test(){
@@ -197,4 +197,59 @@ public static void test(){
         }while (a!=0);
         return b.toString();
     }
+```
+
+## 五、日期练习
+
+输入将来的某一天，计算这一天是星期几
+距离今天还有多少天
+
+getTimeInMillis();
+
+```java
+    public static void main(String[] args) {
+        int year,month,day;
+        long time1,time2,betweenDays;
+        Scanner reader = new Scanner(System.in);
+        year = reader.nextInt();
+        month = reader.nextInt();
+        day = reader.nextInt();
+        Calendar calendar = Calendar.getInstance();
+        time1 = calendar.getTimeInMillis();
+        calendar.set(year,month-1,day);
+        time2 = calendar.getTimeInMillis();
+
+        betweenDays = (time2-time1)/(1000*24*60*60);
+        System.out.println("距离今天还有："+betweenDays+"天");
+         System.out.println("星期："+DayWeek((calendar.get(Calendar.DAY_OF_WEEK)+6)%7));
+
+    }
+    public static String DayWeek(int n){
+
+        switch (n){
+            case 1: return "一";
+            case 2:return  "二";
+            case 3:return "三";
+            case 4: return "四";
+            case 5:return  "五";
+            case 6:return "六";
+            case 0:return "日";
+        }
+        return null;
+    }
+```
+
+## 随机数
+
+从52张扑克牌中抽取5张，要求不与之前的一样
+$\color{red}{采用绑定随机化}$的方法
+
+> 分析：如果从52个整数中随机生成5个数，并且要求5个数不同
+> 程序的运行过程具有不确定性，因为基数太小，发生冲突的概率相对较大
+>
+> * 解决办法：随机生成52 的double数，绑定到52张牌上，然后将这52个随机数进行排序，相当于洗牌的过程。
+> * 优点：因为double 的基数较大，产生冲突的概率__几乎__为0
+
+```java
+
 ```
