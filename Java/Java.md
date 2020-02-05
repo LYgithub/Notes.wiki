@@ -295,15 +295,79 @@ $\color{red}{(calendar.get(Calendar.DAY\_OF\_WEEK)+6)\%7 }$
 
 ## 七、类
 
+### 基本规则
+
+自定义的数据类型，包含属性和操作
+> (首字母大写，变量和方法首字母小写)
+> 变量用名词或者形容词
+> 方法名用动词
+> 返回值是boolen型 明前加is
+> 名有多个单词，除首单词外，其余单词首字母大写
+
+```java
+class Point {
+    int x,y;
+    move(int x,int y);
+    show();
+}
+```
+
+### 方法重载
+
+Java 也通过参数的类型区别方法  
+重载：方法名相同，参数不同：个数、类型、次序不同  
+$\color{red}{不包括返回值}$
+
+```java
+    class Fushu{
+        double shi,xu;
+        Fushu add(Fushu f){
+            Fushu f1;
+            f1 = new Fushu();
+            f1.shi = f.shi + shi;
+            f1.xu = f.xu + xu;
+            return f1;
+        }
+        Fushu add(double f){
+            Fushu f1;
+            f1 = new Fushu();
+            f1.shi = f + shi;
+            f1.xu = xu;
+            return f1;
+        }
+    }
+```
+
+### 构造函数
+
+### 类变量与类方法
+
+实例变量：创建对象时，分配内存，通过对象访问这些对象  
+类变量：在常见第一个类时分配空间，和其他类共享  
+类变量和类方法何以通过对象访问也可通过类名进行访问
+
+```java
+    class Point{
+        static int color;
+        static void move();
+    }
+```
+
 ## 八、图形化界面
 
-### 组件和容器
+### $\color{#099}{组件和容器}$
+
+抽象窗口工具包 AWT  
+Swing
 
 AWT容器：
-|基本组件|名称|
-|:--:|      :--:|
-|window类|  窗口类|
-|Frame类|   框架类|
-|Dailog类|  对话框类|
-|Panel类|   面板类|
+|基本组件|名称|||
+|:--:|   :--:|:--|--|
+|window类|  窗口类|无边框和标题,不能附加到其他的容器||
+|Frame类|框架类|可以有一个菜单条，否则与window十分相似||
+|Dailog类| 对话框类|只有在一个相应的Frame类存在才存在||
+|Panel类| 面板类|在窗口里边进行划分||
 
+控件
+
+Button、Label、TextField、TextArea。。。
