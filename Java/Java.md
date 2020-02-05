@@ -371,3 +371,5 @@ AWT容器：
 控件
 
 Button、Label、TextField、TextArea。。。
+
+![Form_1](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Form_1.png)
