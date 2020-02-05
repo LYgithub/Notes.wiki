@@ -292,3 +292,18 @@ $\color{red}{(calendar.get(Calendar.DAY\_OF\_WEEK)+6)\%7 }$
         System.out.println((calendar.get(Calendar.DAY_OF_WEEK)+6)%7);
     }
 ```
+
+## 七、类
+
+## 八、图形化界面
+
+### 组件和容器
+
+AWT容器：
+|基本组件|名称|
+|:--:|      :--:|
+|window类|  窗口类|
+|Frame类|   框架类|
+|Dailog类|  对话框类|
+|Panel类|   面板类|
+
