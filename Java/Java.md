@@ -373,3 +373,36 @@ AWT容器：
 Button、Label、TextField、TextArea。。。
 
 ![Form_1](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Form_1.png)
+
+### 窗体程序的创建
+
+```java
+package win1;
+
+import java.awt.*;
+
+/**
+ * @author Mac
+ * @Project Name: WinForm
+ * @Package Name: win1
+ * Created by MacBook Air on 2020/02/05.
+ * Copyright © 2020 KawYang. All rights reserved.
+ */
+public class MyFrame {
+    public static void main(String[] args) {
+        //窗口标题 Hello world
+        Frame fr = new Frame("Hello World");
+        fr.setSize(500,500);
+        fr.setBackground(Color.cyan);
+        Panel pa = new Panel();
+        pa.setSize(530,630);
+        pa.setBackground(Color.GRAY );
+        fr.add(pa);
+        fr.setVisible(true);
+    }
+}
+```
+
+效果图：  
+
+![Form_2](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Form_2.png)
