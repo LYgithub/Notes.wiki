@@ -376,6 +376,8 @@ Button、Label、TextField、TextArea。。。
 
 ### 窗体程序的创建
 
+使用控件直接申请，创建相应对象，然后通过对象内置函数进行设置控件功能等
+
 ```java
 package win1;
 
@@ -406,3 +408,28 @@ public class MyFrame {
 效果图：  
 
 ![Form_2](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Form_2.png)
+
+Button创建
+
+```java
+public class MyButton {
+    public static void main(String[] args) {
+        Frame fr = new Frame("MyButton");
+        fr.setLayout(new FlowLayout());
+        Button button1 = new Button("OK");
+        Button button2 = new Button("OPEN");
+        Button button3 = new Button("CLOSE");
+        button1.setEnabled(true);
+        button2.setEnabled(false);
+        fr.add(button1);
+        fr.add(button2);
+        fr.add(button3);
+        fr.setSize(300,300);
+        fr.setVisible(true);
+    }
+}
+```
+
+效果图：
+
+![From_3](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Form_3.png)
