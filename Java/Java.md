@@ -372,6 +372,7 @@ AWT容器：
 
 Button、Label、TextField、TextArea。。。
 
+![Form_0](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Form_0.png)
 ![Form_1](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Form_1.png)
 
 ### 窗体程序的创建
@@ -409,7 +410,9 @@ public class MyFrame {
 
 ![Form_2](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Form_2.png)
 
-Button创建
+---
+
+### $\color{#188}{Button创建}$
 
 ```java
 public class MyButton {
@@ -433,3 +436,29 @@ public class MyButton {
 效果图：
 
 ![From_3](https://gitee.com/KawYang/Notes/raw/master/Image/Java/Form_3.png)
+
+### $\color{#189}{登录页面}$
+
+```java
+public class Login {
+    public static void main(String[] args) {
+        JFrame fr = new JFrame("Login");
+        fr.setSize(400,100);
+        fr.setBackground(Color.cyan);
+        //设置窗体在桌面上的位置
+        fr.setLocation(300,300);
+        //容器
+        Container fr_container = fr.getContentPane();
+        //设置布局
+        fr_container.setLayout(new FlowLayout());
+        fr_container.add(new JLabel("User"));
+        fr_container.add(new JTextField("user1",10));
+        fr_container.add(new JLabel("Passed"));
+        fr_container.add(new JPasswordField("passed",10));
+        fr_container.add(new JButton("OK"));
+        fr_container.add(new JButton("Cancel"));
+        fr.setVisible(true);
+    }
+}
+
+```
